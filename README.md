@@ -311,6 +311,7 @@ An opinionated list of awesome compiler frameworks, libraries, software and reso
 - [MoonBit](https://www.moonbitlang.com/) - An end-to-end programming language toolchain for cloud and edge computing using WebAssembly.
 - [Noir](https://github.com/noir-lang/noir) - A domain specific language for zero knowledge proofs.
 - [SEMAPRAX](https://github.com/wavect/semaprax) - Experimental agent-native systems programming language with stable semantic identity and bounded native and WebAssembly compiler lanes ([website](https://wavect.io/semaprax/)).
+- [ZAL](https://github.com/ZerologCH/zal) - Statically typed agent workflow language and Rust compiler targeting a bytecode VM and Cranelift JIT/AOT backends, with compile-time capability and `Secret<T>` leak checks plus append-only JSONL checkpoints; BSL 1.1 source-available (converts to Apache 2.0 after 4 years; 0.1.0 on 2030-11-07) ([website](https://zerolog.ch/zal)).
 
 ## Solidity
 
