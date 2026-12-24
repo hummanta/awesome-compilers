@@ -344,6 +344,7 @@ An opinionated list of awesome compiler frameworks, libraries, software and reso
 - [solidity-rs](https://github.com/camden-smallwood/solidity-rs) - Solidity 0.8.X AST parsing and analysis in Rust.
 - [solidity](https://github.com/ethereum/solidity) - Official Compiler for the Solidity Smart Contracts Programming Language.
 - [SOLL](https://github.com/second-state/SOLL) - SOLL is a new compiler for generate Ewasm from solidity and yul.
+- [SolScript](https://github.com/cryptuon/solscript) - Pre-1.0 Solidity-to-Solana compiler in Rust that generates Anchor programs from a subset of Solidity.
 - [Soltsice](https://github.com/Soltsice/Soltsice) - Solidity & TypeScript Integration, Configuration and Examples.
 - [sulk](https://github.com/lukehedger/sulk) - Solidity compilation without the tears.
 - [surya](https://github.com/Consensys/surya) - Utility tool for smart contract systems, offering a number of visual outputs and information about the contracts’ structure.
